@@ -1,4 +1,4 @@
-# Bugged entity shading on GL4ES
+# Bugged entity shading on GL4ES / KW
 
 Download [GL4ES fix](https://modrinth.com/mod/gl4es-fix)
 
