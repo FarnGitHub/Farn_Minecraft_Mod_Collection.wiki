@@ -10,6 +10,6 @@ Install [No Startup' Screen mod](https://modrinth.com/mod/stationapis-no-startup
 
 # Alway more item
 
-Crash due missing the guava's failureaccess library
+Crash due to missing the guava's failureaccess library
 
-Download [failureacess.jar](https://github.com/google/guava/releases) and put the content inside AMI mod jar
+Download [failureacess.jar](https://github.com/google/guava/releases) and put the content inside AMI .jar file
