@@ -12,4 +12,4 @@ Install [No Startup' Screen mod](https://modrinth.com/mod/stationapis-no-startup
 
 Crash due to missing the guava's failureaccess library
 
-Download [failureacess.jar](https://github.com/google/guava/releases) and put the content inside AMI .jar file
+Download [failureacess.jar](https://github.com/FarnGitHub/Farn_Minecraft_Mod_Collection/raw/refs/heads/old/Failure%20Access-1.0.3.jar) 
