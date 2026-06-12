@@ -1,4 +1,4 @@
-# Bugged entity and non terrain shading on GL4ES / KW
+# Bugged entity and non terrain shading on GL4ES / Krypton wrapper
 
 Download [GL4ES fix](https://modrinth.com/mod/gl4es-fix)
 
