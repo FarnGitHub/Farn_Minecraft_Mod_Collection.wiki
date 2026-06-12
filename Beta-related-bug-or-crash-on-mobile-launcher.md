@@ -22,7 +22,9 @@ Download [failureacess.jar](https://github.com/FarnGitHub/Farn_Minecraft_Mod_Col
 
 ## Beta Lan
 
-Open to lan doesn't work due to permission issue
+For Android, Open to lan doesn't work due to permission issue with launching server jar
+
+Likely the same for IOS
 
 There are not any known fix currently
 
