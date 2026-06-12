@@ -2,6 +2,12 @@
 
 Download [GL4ES fix](https://modrinth.com/mod/gl4es-fix)
 
+- Use Javaagent if you strictly want vanilla
+- Use Risugami's modloader version if you use that modloader (Although you can use Java Agent Aswell)
+- Use Babric if you also use that modloader
+
+## Babric
+
 # StationAPI
 
 Mobile launcher are know to not work well with mod that add custom loading screen to old version notably with gtnh modpack's better loading screen mod
