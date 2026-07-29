@@ -8,5 +8,6 @@
 2. Click "add agent" and add the JarModAgent (ADDING IT AS JAR MOD DOESN'T MAKE IT WORK)
 3. Drop your unimined mod into the mods folder
 
-if you had issue with the farn version try the original version here
+# Some other note
+there are some issue with my version of jarmodagent so you should try this version instead
 https://maven.wagyourtail.xyz/releases/xyz/wagyourtail/unimined/jarmod-agent/0.1.3/jarmod-agent-0.1.3-all.jar
