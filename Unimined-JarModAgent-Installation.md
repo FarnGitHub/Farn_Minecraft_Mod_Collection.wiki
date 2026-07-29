@@ -9,5 +9,5 @@
 3. Drop your unimined mod into the mods folder
 
 # Some other note
-there are some issue with my version of jarmodagent so you should try this version instead
+there are some issue with my version of jarmodagent so you should try this version instead unless you use something like legacyfix which has some incompatibility with original jarmodagent
 https://maven.wagyourtail.xyz/releases/xyz/wagyourtail/unimined/jarmod-agent/0.1.3/jarmod-agent-0.1.3-all.jar
