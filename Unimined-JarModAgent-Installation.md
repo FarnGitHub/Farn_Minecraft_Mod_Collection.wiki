@@ -12,4 +12,6 @@
 # Some other note
 there are some issue with my version of jarmodagent so you should try [the original version instead](https://maven.wagyourtail.xyz/releases/xyz/wagyourtail/unimined/jarmod-agent/0.1.3/jarmod-agent-0.1.3-all.jar) instead 
 
+and the jvm arg should be `-javaagent:jarmod-agent-0.1.3-all.jar` instead
+
 unless you use something like legacyfix which has some incompatibility with original jarmodagent 
